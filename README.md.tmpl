@@ -147,7 +147,7 @@ Built on [flutter3d](https://github.com/leesander1/flutter3d), my 3D engine for 
     </td>
     <td align="center" width="50%">
       <a href="https://contrail.leesander.workers.dev">
-        <img src="assets/images/contrail.png" width="150" alt="Contrail">
+        <img src="assets/images/contrail-game.png" width="150" alt="Contrail">
       </a>
       <br>
       <strong>Contrail</strong>
@@ -167,7 +167,7 @@ Built on [flutter3d](https://github.com/leesander1/flutter3d), my 3D engine for 
     </td>
     <td align="center" width="50%">
       <a href="https://midnight-run.leesander.workers.dev">
-        <img src="assets/images/midnight-run.png" width="150" alt="Midnight Run">
+        <img src="assets/images/midnight-run-game.png" width="150" alt="Midnight Run">
       </a>
       <br>
       <strong>Midnight Run</strong>
