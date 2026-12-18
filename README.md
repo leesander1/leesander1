@@ -1,4 +1,4 @@
-# Hi there I'm Lee Sander
+# What's happening! My name is Lee Sander
 Check out my website and get to know more about me and the cool stuff I am working on or connect with me!
 
 [![Website Badge](https://img.shields.io/badge/-leesander-teal?style=flat-square&logo=google-chrome&logoColor=white&link=https://leesander.com)](https://leesander.com)
@@ -179,4 +179,4 @@ Built on [flutter3d](https://github.com/leesander1/flutter3d), my 3D engine for 
 
 - - -
 
-**Last Updated**: *Fri Dec 18 02:50:34 2026*
+**Last Updated**: *Fri Dec 18 14:27:37 2026*
